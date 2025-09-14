@@ -1,0 +1,112 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --bg-main: linear-gradient(to right, black,rgb(73, 13, 13),black);
+  
+    --text-color:linear-gradient(to left, rgb(132, 9, 9),rgb(73, 13, 13),black);
+
+}
+
+body{
+    background: var(--bg-main);
+    font-family: cursive;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.stop-watch{
+    width: 100%;
+    height: 300px;
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    box-shadow: 26px 26px 52px rgba(16, 15, 15, 0.553),-26px -26px 26px rgba(11, 11, 11, 0.411),-26px -26px 26px rgba(17, 0, 0, 0.411);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 40px;
+    z-index: 1000;
+    overflow: visible;
+    
+}
+
+.before{
+    /* content: ''; */
+    width: 500px;
+    height: 100vh;
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+    box-shadow: 26px 26px 52px rgba(69, 11, 11, 0.7),-26px -26px 26px rgba(11, 11, 11, 0.411),-26px -26px 26px rgba(48, 1, 1, 0.411);
+    z-index:   -1000;
+     transform: rotate(180deg);
+     margin-left: 100px;
+   
+
+
+}
+
+.after{
+    /* content: ''; */
+    width: 500px;
+    height: 100vh;
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+    box-shadow: 26px 26px 52px rgba(16, 15, 15, 0.553),-26px -26px 26px rgba(11, 11, 11, 0.411),-26px -26px 26px rgba(69, 11, 11, 0.7);
+     z-index:   -1000;
+     transform: rotate(180deg);
+     margin-right: 100px;
+   
+
+
+}
+ h1{
+    color: white;
+    font-family: cursive;
+    font-size: 40px;
+    margin-top: 40px;
+
+}
+
+#time-display{
+    color: rgb(247, 243, 243);
+    font-size: 60px;
+   width: 400px;
+   margin-left: 80px;
+}
+
+.all-btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    margin-bottom: 50px;
+    transition: all 0.2s ease 2s;
+}
+button{
+    width: 120px;
+    height: 50px;
+    box-shadow: 2px 2px 6px rgb(21, 2, 2),-2px -2px 6px rgb(23, 7, 7);
+    border-radius: 10px;
+    font-size: 20px;
+    letter-spacing: 1px;
+    color: rgba(255, 255, 255, 0.823);
+   border: none;
+    background: rgb(73, 13, 13);
+}
+
+
+.all-btn button:hover{
+    cursor: pointer;
+  background-color: rgba(12, 12, 12, 0.829);
+  color: rgb(238, 231, 231);
+  font-size: 20px;
+ 
+}
+
+
